@@ -1,7 +1,6 @@
 services:
   db:
     image: postgres:16
-    container_name: odoo-db
     restart: always
     environment:
       - POSTGRES_USER=odoo
@@ -18,7 +17,7 @@ services:
     depends_on:
       - db
     ports:
-      - "8069:8069"
+      - "8090:8069"
     environment:
       - DB_HOST=db
       - DB_PORT=5432

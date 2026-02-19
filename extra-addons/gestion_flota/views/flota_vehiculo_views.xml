@@ -1,0 +1,37 @@
+<odoo>
+
+    <record id="view_vehiculo_tree" model="ir.ui.view">
+        <field name="name">flota.vehiculo.tree</field>
+        <field name="model">flota.vehiculo</field>
+        <field name="arch" type="xml">
+            <list string="Vehículos">
+                <field name="modelo"/>
+                <field name="matricula"/>
+                <field name="necesita_revision"/>
+            </list>
+        </field>
+        </record>
+
+        <record id="view_vehiculo_form" model="ir.ui.view">
+        <field name="name">flota.vehiculo.form</field>
+        <field name="model">flota.vehiculo</field>
+        <field name="arch" type="xml">
+            <form string="Vehículo">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="modelo"/>
+                            <field name="matricula"/>
+                            <field name="fecha_compra"/>
+                        </group>
+                        <group>
+                            <field name="tipo_motor"/>
+                            <field name="kilometraje"/>
+                            <field name="necesita_revision"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>
